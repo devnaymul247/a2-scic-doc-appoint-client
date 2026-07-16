@@ -2,7 +2,7 @@
 Doctor Appointment Manager(DocAppoint)
 
 ## live site URL:
-https://a9-doc-appoint-client.vercel.app
+https://a2-scic-doc-appoint-project.app
 
 ## Website Features:
 1. user signin & signup option

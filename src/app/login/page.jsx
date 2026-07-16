@@ -17,11 +17,11 @@ import { FcGoogle } from "react-icons/fc";
 
 const LoginPage = () => {
   // ==== to redirect user to the page they wanted to access after login ====
-  const router = useRouter();
-  const searchParams = useSearchParams();
-  const redirectTo = searchParams.get('redirect')
+  // const router = useRouter();
+  // const searchParams = useSearchParams();
+  // const redirectTo = searchParams.get('redirect')
   // ==== to redirect user to the page they wanted to access after login ====
-  
+
   const onSubmit = async (e) => {
     e.preventDefault();
 
@@ -34,8 +34,8 @@ const LoginPage = () => {
     });
 
     if (data) {
-      // redirect('/')
-      router.push(redirectTo);
+      redirect('/')
+      // router.push(redirectTo);
     }
 
     if (error) {

@@ -8,21 +8,20 @@ export async function proxy(request) {
         headers: await headers()
     })
     // ==== to redirect user to the page they wanted to access after login ====
-    const { pathname } = request.nextUrl;
+    // const { pathname } = request.nextUrl;
     // ==== to redirect user to the page they wanted to access after login ====
-    
+
     if(!session) {
         // router.push('/dashboard');
 
         // *** to redirect user to the Home page ***
-        //  return NextResponse.redirect(new URL('/login', request.url));
+         return NextResponse.redirect(new URL('/login', request.url));
 
         // ==== to redirect user to the page they wanted to access after login ====
-         return NextResponse.redirect(
-      new URL(`/login?redirect=${pathname}`, request.url)
-    );
+    //      return NextResponse.redirect(
+    //   new URL(`/login?redirect=${pathname}`, request.url));
     }
-    return NextResponse.next();
+    // return NextResponse.next();
     // ==== to redirect user to the page they wanted to access after login ====
 }
  
